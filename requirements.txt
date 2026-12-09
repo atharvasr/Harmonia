@@ -1,4 +1,4 @@
-# Harmonia has NO required Python packages. Everything it needs to run is in
+# Harmonia has zero required Python packages. Everything it needs to run is in
 # the standard library. This file lists OPTIONAL packages only; the program
 # starts and plays music without any of them and reports which are  in a useful form; install from your distro:
 #   gtk4, libadwaita, python-gobject   -> native GTK front 

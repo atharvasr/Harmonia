@@ -1,5 +1,5 @@
 # Harmonia
-# HARMONIA IS UNDER MAINTAINANCE
+# HARMONIA IS  shutting down and will no long get more updates thank you UNDER MAINTAINANCE.
 
 under contributions lightweight offline Linux music player with broad audio-format support,
 metadata handling, playlists, queue management, library scanning, artwork,
